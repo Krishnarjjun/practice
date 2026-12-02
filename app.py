@@ -1,12 +1,12 @@
-students = []
+emp = []
 
 def add_sudents(name , roll):
     student = {"name" : name, 'roll' : roll}
 
-    students.append(student)
-    return students
+    emp.append(student)
+    return emp
 def get_student():
-    return students
+    return emp
 
 if __name__ == "__main__":
     add_sudents("Krishna", 124)
