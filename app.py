@@ -9,6 +9,6 @@ def get_student():
     return students
 
 if __name__ == "__main__":
-    add_sudents("Krishna", 123)
+    add_sudents("Krishna", 124)
 
-    print(get_student())
+    print(get_student())    
